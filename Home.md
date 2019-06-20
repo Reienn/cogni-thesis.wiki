@@ -64,7 +64,7 @@ Used technology: MEAN stack
 2. Routing
 * **routes.js** - handling HTTP requests, running controllers
 3. Controllers
-* **signup** - checking if user name is unique, hashing password with salt, saving user in database
+* **signup** - checking if user name is unique, hashing password with salt, saving user data in database
 * **login** - finding in database user with given user name, comparing passwords with bcrypt, generating and sending the token
 * **newPassword** - finding user with given name and email, generating and sending by email link to new password form, saving request in database
 * **resetPassword** - if request found in database, updating user's password in database
